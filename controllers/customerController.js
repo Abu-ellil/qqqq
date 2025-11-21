@@ -49,7 +49,7 @@ const getNearbyStores = async (req, res) => {
   } catch (error) {
     res.status(500).json({
       success: false,
-      message: 'Failed to get nearby stores',
+      message: 'Failed to get customer profile',
       error: error.message
     });
   }
@@ -623,7 +623,7 @@ const updateCustomerProfile = async (req, res) => {
       user: user.toObject()
     });
   } catch (error) {
-    res.status(50).json({
+    res.status(500).json({
       success: false,
       message: 'Profile update failed',
       error: error.message

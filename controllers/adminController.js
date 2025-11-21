@@ -42,7 +42,7 @@ const getAllUsers = async (req, res) => {
   } catch (error) {
     res.status(500).json({
       success: false,
-      message: 'Failed to get users',
+      message: 'Failed to get dashboard analytics',
       error: error.message
     });
   }
@@ -912,7 +912,7 @@ const updateStoreCommission = async (req, res) => {
       store
     });
   } catch (error) {
-    res.status(50).json({
+    res.status(500).json({
       success: false,
       message: 'Failed to update commission rate',
       error: error.message

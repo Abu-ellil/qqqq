@@ -462,9 +462,9 @@ const getDriverEarnings = async (req, res) => {
       }
     });
   } catch (error) {
-    res.status(50).json({
+    res.status(500).json({
       success: false,
-      message: 'Failed to get driver earnings',
+      message: 'Failed to update driver profile',
       error: error.message
     });
   }

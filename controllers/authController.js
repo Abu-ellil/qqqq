@@ -73,7 +73,7 @@ const register = async (req, res) => {
       }
     });
   } catch (error) {
-    res.status(50).json({
+    res.status(500).json({
       success: false,
       message: 'Registration failed',
       error: error.message
@@ -253,7 +253,7 @@ const refreshToken = async (req, res) => {
       token: newToken
     });
   } catch (error) {
-    res.status(50).json({
+    res.status(500).json({
       success: false,
       message: 'Token refresh failed',
       error: error.message
