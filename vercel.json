@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "name": "tawseela-grocery-delivery-api",
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "server.js"
+    }
+ ],
+  "environment": {
+    "NODE_ENV": "production",
+    "MONGODB_URI": "$MONGODB_URI",
+    "JWT_SECRET": "$JWT_SECRET",
+    "JWT_REFRESH_SECRET": "$JWT_REFRESH_SECRET",
+    "TWILIO_ACCOUNT_SID": "$TWILIO_ACCOUNT_SID",
+    "TWILIO_AUTH_TOKEN": "$TWILIO_AUTH_TOKEN",
+    "TWILIO_PHONE_NUMBER": "$TWILIO_PHONE_NUMBER",
+    "EMAIL_HOST": "$EMAIL_HOST",
+    "EMAIL_PORT": "$EMAIL_PORT",
+    "EMAIL_USER": "$EMAIL_USER",
+    "EMAIL_PASS": "$EMAIL_PASS",
+    "STRIPE_SECRET_KEY": "$STRIPE_SECRET_KEY",
+    "STRIPE_WEBHOOK_SECRET": "$STRIPE_WEBHOOK_SECRET",
+    "GOOGLE_MAPS_API_KEY": "$GOOGLE_MAPS_API_KEY",
+    "REDIS_URL": "$REDIS_URL"
+  }
+}
